@@ -3,66 +3,66 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy Policy – Calorie Calculator: TDEE, BMR</title>
+<title>Privacy Policy – Calorie Calculator &amp; Counter</title>
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
 <main>
   <h1>Privacy Policy</h1>
-  <p class="muted">Calorie Calculator: TDEE, BMR (package <code>com.caloriecalculator.tdee</code>)<br>
-  Developer: MOHIT AGENCIES · Effective date: 1 December 2026</p>
+  <p class="muted">Calorie Calculator &amp; Counter (package <code>com.caloriecalculator.tdee</code>)<br>
+  Developer: MOHIT AGENCIES · Effective date: 11 December 2026</p>
 
-  <p>This policy explains what information the Calorie Calculator app ("the app") uses, why, and your choices.
-  In short: <strong>the app has no account system and no server of its own. Your details and logs are stored only on your device.</strong>
-  The app shows ads from Google AdMob, which collects some data as described below.</p>
+  <p>This policy explains what information the Calorie Calculator &amp; Counter app ("the app") uses, why, and your choices.
+  In short: <strong>the app has no account system and no server of its own. Your profile and food diary are stored only on your device.</strong>
+  The app is not fully offline: if you allow it, a food that is not in the built-in library can be looked up online through Google's Gemini API,
+  and the app shows ads from Google AdMob. Both are described below.</p>
 
   <h2>1. Information stored on your device only</h2>
   <ul>
-    <li><strong>Your profile</strong>: the name you type, sex, age, height, weight, type of daily work, usual steps, usual workouts,
-      goal (lose, maintain or gain), pace, goal weight and units. Used only to calculate your calories.</li>
-    <li><strong>Your logs</strong>: foods you add to each meal, steps, workouts and the weights you record.</li>
-    <li><strong>Saved AI answers</strong>: calorie values the AI returned for foods, kept so the same food never needs the AI again.</li>
+    <li><strong>Your profile</strong>: the name you type, gender, age, height, weight, goals and activity level. Used only to calculate your calories and targets.</li>
+    <li><strong>Your logs</strong>: foods you log in each meal, weight entries, water intake, custom foods and saved meals, and your settings.</li>
+    <li><strong>Saved lookups</strong>: nutrition details returned for foods you looked up online, kept on the device so each food is looked up only once.</li>
   </ul>
   <p>We (MOHIT AGENCIES) have no server and do not collect, receive, sell or share this information.
-  The app does not read data from other apps, sensors, location or health services: it only uses what you type or say.</p>
+  The app does not read data from other apps, sensors or health services.</p>
 
-  <h2>2. AI features (Google Gemini API)</h2>
-  <p>Two optional features use Google's Gemini API: <strong>"Ask AI"</strong> when a food is not in the built-in list, and
-  <strong>"Describe your day"</strong> to turn a description of your activities into calories. Only when you tap one of these buttons,
-  the text you typed (for example "2 aloo paratha with curd" or "30 min gym and cricket 2 hours") and any photo you chose to attach
-  (a food, a packet label or a fitness-watch screenshot, shrunk before sending) are sent directly from your phone to Google to get the estimate.
-  Photos are not kept by the app. Your name, age, weight and other details are <strong>not</strong> sent.
-  Google processes this text under the <a href="https://ai.google.dev/gemini-api/terms">Gemini API Additional Terms of Service</a>
-  and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>; on the free tier Google may use submitted text
-  to improve its products, so do not type personal information into these boxes.</p>
-  <p>If you use the microphone button, your phone's speech-recognition service (usually Google) turns your voice into text first;
-  only the resulting text is used as described above.</p>
+  <h2>2. Online food lookup (Google Gemini API)</h2>
+  <p>Online lookup runs only when your search finds nothing suitable in the local food library, and <strong>only after you allow it</strong>
+  (the app asks first, and you can turn it off any time in Settings → Online food lookup). When it runs, the following is sent from your phone to Google
+  over an encrypted connection: <strong>the food name you typed (up to 80 characters)</strong>, plus the request itself, so your IP address and basic device network information are visible to Google,
+  as with any internet request.</p>
+  <p>It does <strong>not</strong> send your name, profile, body measurements, goals, food diary or weight history. The app does not send photos or voice recordings.</p>
+  <p>Google processes these requests under the <a href="https://ai.google.dev/gemini-api/terms">Gemini API Additional Terms of Service</a>
+  and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. On the free tier, Google may use submitted text to improve its products,
+  so do not type personal information into the food search box. Results are checked, cached on your device and saved to your library only when you choose one.
+  You can also enter your own Gemini API key in Settings; it is kept only on your device.</p>
 
   <h2>3. Permissions</h2>
   <ul>
-    <li><strong>Internet</strong>: to load ads and, when you tap an AI button, to get the AI estimate. The app asks for no other permissions.</li>
+    <li><strong>Internet and network state</strong>: to load ads, to check whether you are online, and for the optional food lookup. The app asks for no other permissions:
+      it does not use your location, contacts, camera, microphone or photos, and does not track you in the background.</li>
   </ul>
 
   <h2>4. Advertising (Google AdMob)</h2>
-  <p>The app is free and shows ads served by Google AdMob. To show and measure ads, Google may collect and process
-  information such as your device's advertising ID, IP address (which can show your approximate location), device and app information,
-  and ad interactions. Your profile and logs are never shared with Google or any ad network.
+  <p>The app is free and shows banner and interstitial ads served by Google AdMob. To show and measure ads, Google may collect and process
+  information such as your device's advertising ID, IP address (which can show your approximate location), device and app information, crash and diagnostic data,
+  and ad interactions. Your profile and food diary are never shared with Google AdMob or any advertiser.
   Where required by law (for example in the EEA, UK and Switzerland), the app asks for your consent using Google's consent
-  form before ads are personalised, and you can change your choice anytime from the app menu (⋮ → Ad privacy settings).
+  form before ads are personalised, and you can change your choice anytime from the app menu (Ad privacy settings).
   You can also reset or delete your advertising ID in your phone's Google settings.</p>
   <p>Learn how Google uses information: <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>
   and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 
-  <h2>5. Data retention and deletion</h2>
-  <p>Your data stays on your device until you delete it. You can delete foods, workouts and weights inside the app, or delete all app data at any time by
-  uninstalling the app or using Settings → Apps → Calorie Calculator → Storage → Clear data. Because we do not hold any copy, there is nothing
-  else to delete on our side.</p>
+  <h2>5. Your controls, data retention and deletion</h2>
+  <p>Your data stays on your device until you delete it. You can export a copy (Settings → Export my data), delete everything
+  (Settings → Delete all my data), turn off online lookup, and edit or delete any food, meal or weight entry. Uninstalling the app also removes it.
+  Because we hold no copy, there is nothing else to delete on our side. Requests that reach Google are handled under Google's own policies linked above.</p>
 
   <h2>6. Children</h2>
   <p>The app is meant for adults (18+). It is not directed at children and we do not knowingly collect information from children.</p>
 
   <h2>7. Health information</h2>
-  <p>Calories, BMR, BMI and macros are estimates for healthy adults and are not medical advice. Talk to a doctor before changing
+  <p>Calories, BMR, BMI and macros are estimates for general fitness and are not medical advice. Talk to a doctor or registered dietitian before changing
   your diet if you are pregnant, under 18 or have a health condition.</p>
 
   <h2>8. Changes</h2>
