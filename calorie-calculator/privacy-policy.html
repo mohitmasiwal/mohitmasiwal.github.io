@@ -10,12 +10,12 @@
 <main>
   <h1>Privacy Policy</h1>
   <p class="muted">Calorie Calculator &amp; Counter (package <code>com.caloriecalculator.tdee</code>)<br>
-  Developer: MOHIT AGENCIES · Effective date: 12 December 2026</p>
+  Developer: MOHIT AGENCIES · Effective date: 16 December 2026</p>
 
   <p>This policy explains what information the Calorie Calculator &amp; Counter app ("the app") uses, why, and your choices.
   In short: <strong>the app has no account system and no server of its own. Your profile and food diary are stored only on your device.</strong>
   The app is not fully offline: if you allow it, a food that is not in the built-in library can be looked up online through Google's Gemini API,
-  and the app shows ads from Google AdMob. Both are described below.</p>
+  you can scan a photo of food with the same API, and the app shows ads from Google AdMob. These are described below.</p>
 
   <h2>1. Information stored on your device only</h2>
   <ul>
@@ -37,16 +37,23 @@
   (the app asks first, and you can turn it off any time in Settings → Online food lookup). When it runs, the following is sent from your phone to Google
   over an encrypted connection: <strong>the food name you typed (up to 80 characters)</strong>, plus the request itself, so your IP address and basic device network information are visible to Google,
   as with any internet request.</p>
-  <p>It does <strong>not</strong> send your name, profile, body measurements, goals, food diary or weight history. The app does not send photos or voice recordings.</p>
+  <p>It does <strong>not</strong> send your name, profile, body measurements, goals, food diary or weight history. The food search never sends photos (see photo scan below), and the app does not record voice.</p>
   <p>Google processes these requests under the <a href="https://ai.google.dev/gemini-api/terms">Gemini API Additional Terms of Service</a>
   and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. On the free tier, Google may use submitted text to improve its products,
   so do not type personal information into the food search box. Results are checked, cached on your device and saved to your library only when you choose one.
   You can also enter your own Gemini API key in Settings; it is kept only on your device.</p>
 
+  <h3>Photo scan (optional)</h3>
+  <p>If you use <strong>Scan food</strong>, and <strong>only after you allow it</strong>, the photo you take or pick is resized and sent from your phone to
+  Google's Gemini API over an encrypted connection, together with your country code, to recognise the food and estimate its calories. We do not receive or
+  store the photo, and the temporary copy on your phone is deleted after the scan. We use the free tier of the Gemini API: Google may use content sent this way,
+  including photos, to improve its products, and people may review it. Photograph only food, not people, documents or anything personal.
+  Each phone can make up to 10 scans a day. Calories and weights from a photo are estimates, so check them before adding.</p>
+
   <h2>3. Permissions</h2>
   <ul>
-    <li><strong>Internet and network state</strong>: to load ads, to check whether you are online, and for the optional food lookup. The app asks for no other permissions:
-      it does not use your location, contacts, camera, microphone or photos, and does not track you in the background.</li>
+    <li><strong>Internet and network state</strong>: to load ads, to check whether you are online, and for the optional food lookup and photo scan. The app asks for no other permissions:
+      photo scan opens your phone's own camera app or photo picker, so the app gets only the one photo you take or choose. It does not use your location, contacts or microphone, and does not track you in the background.</li>
   </ul>
 
   <h2>4. Advertising (Google AdMob)</h2>
